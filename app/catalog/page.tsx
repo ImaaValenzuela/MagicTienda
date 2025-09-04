@@ -138,7 +138,7 @@ const ProductPreviewModal = ({
 
   const handleWhatsAppOrder = () => {
     const message = `Hola! Me interesa la zapatilla: ${sneaker.name}. ¿Podrías darme más información?`
-    const whatsappUrl = `https://wa.me/?text=${encodeURIComponent(message)}`
+    const whatsappUrl = `https://wa.me/5491124811468?text=${encodeURIComponent(message)}`
     window.open(whatsappUrl, "_blank")
   }
 
